@@ -1,0 +1,15 @@
+{
+  "name": "@aily-project/lib-otto-pca9685",
+  "nickname": "Otto机器人(PCA9685)",
+  "nickname_zh_cn": "Otto机器人(PCA9685)",
+  "nickname_en": "Otto Robot (PCA9685)",
+  "description": "基于PCA9685舵机驱动板的Otto双足机器人控制库",
+  "version": "1.0.0",
+  "compatibility": {
+    "core": ["esp32:esp32"],
+    "voltage": [5]
+  },
+  "keywords": ["aily", "blockly", "otto", "robot", "pca9685", "servo", "bipedal"],
+  "tested": true,
+  "url": "https://github.com/OttoDIY/OttoDIYLib"
+}
